@@ -1,0 +1,157 @@
+@charset "UTF-8";
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: 游明朝,"Yu Mincho",YuMincho,"Hiragino Mincho ProN",HGS明朝E,"Sawarabi Mincho",serif;
+  font-size: 1.6rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.sans-serif {
+  font-family: -apple-system, blinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+}
+
+.container {
+  width: 100%;
+  overflow: hidden;
+}
+
+/*=============================
+button
+============================== */
+.btn_blue {
+  color: #fff;
+  background-color: #292c7f;
+  text-align: center;
+  border: none;
+  padding: 10px 25px;
+  display: block;
+  box-sizing: border-box;
+}
+
+/*=============================
+header
+============================== */
+header {
+  box-sizing: border-box;
+  background-color: #fff;
+  width: 100%;
+  height: 60px;
+  position: absolute;
+  text-align: center;
+  padding: 10px 0;
+  z-index: 9999;
+  top: 0;
+}
+header p.logo img {
+  width: 141px;
+  height: auto;
+}
+header ul.gnavi {
+  background-color: #fff;
+}
+header ul.gnavi li .menu {
+  display: block;
+  width: 28px;
+  height: 21px;
+  position: absolute;
+  top: 19px;
+  right: 15px;
+  background-image: url(../img/common/header_menu_open.png);
+  background-size: cover;
+}
+header ul.gnavi li .menu.active {
+  background-image: url(../img/common/header_menu_close.png);
+}
+header ul.gnavi li ul.child {
+  display: none;
+  border-top: 1px solid #932536;
+}
+header ul.gnavi li ul.child.active {
+  display: block;
+  height: auto;
+}
+header ul.gnavi li ul.child li {
+  border-bottom: 1px solid #932536;
+  background-image: url(../img/common/gnavi_allow.png);
+  background-position: right 25px center;
+  background-repeat: no-repeat;
+  -webkit-background-size: 9px auto;
+  background-size: 9px auto;
+}
+header ul.gnavi li ul.child li a {
+  color: #000;
+  display: block;
+  text-align: left;
+  box-sizing: border-box;
+  padding: 10px 25px;
+}
+header ul.gnavi li ul.child li.button {
+  padding: 15px 10px 5px 10px;
+  border-bottom: none;
+  background-color: #c89664;
+  background-image: none;
+}
+header ul.gnavi li ul.child li.button a {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/*================================
+footer
+================================*/
+footer {
+  background-color: #c89664;
+  color: #fff;
+  text-align: center;
+  margin: 30px 0 0 0;
+  padding: 50px 0;
+}
+footer a.logo {
+  display: block;
+  width: 196px;
+  margin: 0 auto 15px auto;
+}
+footer .button {
+  margin: 0 20px;
+}
+footer .button a {
+  margin-bottom: 15px;
+}
+footer p {
+  font-size: 1.4rem;
+  line-height: 2.4rem;
+}
+footer .address a {
+  color: #fff;
+}
+footer a.mail {
+  color: #fff;
+}
+footer .sns {
+  text-align: center;
+  margin-top: 20px;
+}
+footer .sns li {
+  display: inline-block;
+  margin: 0 10px;
+  text-align: center;
+}
+footer .sns li a {
+  display: block;
+}
+footer .sns li a img {
+  width: auto;
+  height: 40px;
+}

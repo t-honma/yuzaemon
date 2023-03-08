@@ -1,0 +1,686 @@
+@charset "UTF-8";
+/*==========================
+共通
+============================*/
+.mainvisual {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  margin-top: 60px;
+  height: 200px;
+}
+
+/*===========================
+TOP
+===========================*/
+#top .mainvisual-top {
+  background-image: url(../img/top/top_mainvisual.jpg);
+}
+#top .mainvisual-top h1 {
+  width: 267px;
+  height: 109px;
+  position: absolute;
+  margin: auto;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+#top .mainvisual-top h1 img {
+  max-width: 100%;
+  height: auto;
+}
+#top .lead {
+  text-align: center;
+}
+#top .lead img {
+  display: block;
+  width: 360px;
+  height: auto;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+#top .lead span {
+  background-image: url(../img/top/lead_line.png);
+  background-size: auto 19px;
+  background-repeat: repeat-x;
+  display: block;
+  width: 100%;
+  height: 20px;
+}
+#top .lead .coronavirus {
+  width: 90%;
+  margin: 0 auto;
+}
+#top .lead .coronavirus a {
+  width: 100%;
+  background-color: #292c7f;
+  color: #fff;
+  display: block;
+  font-size: 100%;
+  text-align: center;
+  margin: 15px auto 0 auto;
+  padding: 15px 0;
+}
+#top .lead .banner_area {
+  margin: 50px auto;
+  width: 90%;
+}
+#top .lead .banner_area a {
+  display: block;
+  margin-bottom: 15px;
+}
+#top .lead .banner_area a img {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 0;
+}
+#top .lead .banner_area a.btn {
+  color: #292c7f;
+  font-size: 14px;
+  width: 100%;
+  text-align: center;
+  text-decoration: underline;
+}
+#top .contents .topmenu section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+#top .contents .topmenu section .photo {
+  display: block;
+  margin: 0 auto;
+}
+#top .contents .topmenu section p {
+  margin: -50px 0 20px 0;
+}
+#top .contents .topmenu section p .illust-001 {
+  width: 249px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+#top .contents .topmenu section p .illust-002 {
+  width: 211px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+#top .contents .topmenu section p .illust-003 {
+  width: 215px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+#top .contents .topmenu section p .illust-004 {
+  width: 214px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+#top .contents .topmenu section a {
+  width: auto;
+  margin: 0 15px;
+}
+#top .contents .topplan {
+  background-color: #eee1d3;
+}
+#top .contents .topplan h2 {
+  background-color: #ffcc66;
+  color: #292c7f;
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  padding: 5px 0;
+}
+#top .contents .topplan section {
+  padding-bottom: 30px;
+}
+#top .contents .topplan section img {
+  width: auto;
+  height: auto;
+  display: block;
+  margin: 0 auto 10px auto;
+  max-width: 240px;
+}
+#top .contents .topplan section .course {
+  width: auto;
+  margin: 0 20px;
+}
+#top .contents .topplan section .course .name {
+  color: #292c7f;
+  font-size: 1.8rem;
+  line-height: 2.2rem;
+}
+#top .contents .topplan section .course .name span {
+  font-size: 1.4rem;
+  color: #000;
+  display: block;
+}
+#top .contents .topplan section .course .price {
+  color: #ff0000;
+  font-size: 1.8rem;
+  line-height: 2.4rem;
+  margin-bottom: 10px;
+}
+#top .contents .topplan section .course .price span {
+  font-size: 1rem;
+}
+#top .contents .topnews h2 {
+  background-color: #ffcc66;
+  color: #292c7f;
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  padding: 5px 0;
+}
+#top .contents .topnews ul {
+  width: auto;
+  margin: 0 20px;
+  border-top: 1px solid #292c7f;
+}
+#top .contents .topnews ul li {
+  border-bottom: 1px solid #292c7f;
+  padding: 10px;
+}
+#top .contents .topnews ul li a {
+  color: #ba5340;
+  font-size: 1.6rem;
+  line-height: 2rem;
+}
+#top .contents .topnews ul li a span {
+  display: block;
+}
+
+/*========================
+下層ページ共通
+========================*/
+.lead {
+  color: #292c7f;
+  text-align: center;
+}
+.lead h1 {
+  font-size: 2rem;
+}
+.lead p {
+  font-size: 1.5rem;
+  line-height: 2.4rem;
+}
+
+.contents.sub section h2 {
+  color: #932536;
+  font-size: 1.5rem;
+  line-height: 2.4rem;
+  margin: 0 15px;
+}
+
+section {
+  position: relative;
+}
+section .noslider {
+  max-width: 320px;
+  margin: 0 auto;
+  text-align: center;
+}
+section .noslider p {
+  color: #932536 !important;
+  font-size: 1.5rem !important;
+  line-height: 2.4rem !important;
+  margin: 0 15px !important;
+}
+section .tagBox {
+  position: absolute;
+  width: 90%;
+  top: -15px;
+  z-index: 99999;
+  margin: auto;
+  left: 0;
+  right: 0;
+}
+
+section.brownWrapper {
+  background-color: #ede1d4;
+}
+section.brownWrapper h2 {
+  color: #292c7f;
+  background-color: #ffcc66;
+  text-align: center;
+  font-size: 1.8rem;
+  margin: 0 !important;
+  padding: 5px 0;
+}
+section.brownWrapper .inner {
+  width: 90%;
+  margin: 15px auto;
+}
+
+/* bxslider */
+.bx-wrapper {
+  border: none !important;
+  box-shadow: none !important;
+  margin-bottom: 0 !important;
+}
+.bx-wrapper .bx-viewport {
+  overflow: visible !important;
+}
+.bx-wrapper .bx-caption {
+  position: relative !important;
+  background: none !important;
+  text-align: center;
+}
+.bx-wrapper .bx-caption span {
+  color: #932536 !important;
+  font-size: 1.5rem !important;
+  line-height: 2.4rem !important;
+  margin: 0 15px !important;
+  font-family: 游明朝, "Yu Mincho", YuMincho, "Hiragino Mincho ProN", HGS明朝E, メイリオ, Meiryo, serif !important;
+}
+.bx-wrapper .bx-controls-direction a {
+  z-index: 99999 !important;
+  background-position: center !important;
+  width: 30px !important;
+  height: 50px !important;
+}
+.bx-wrapper .bx-prev {
+  left: 300px !important;
+  background-image: url(../img/common/bx-prev.png) !important;
+  background-size: 30px auto !important;
+}
+.bx-wrapper .bx-next {
+  right: 300px !important;
+  background-image: url(../img/common/bx-next.png) !important;
+  background-size: 30px auto !important;
+}
+
+.sliderWrapper {
+  position: relative;
+  width: 920px;
+  left: 50%;
+  margin-left: -460px;
+}
+.sliderWrapper .tagBox {
+  position: absolute;
+  width: 280px !important;
+  top: -15px;
+  z-index: 99999;
+  margin: auto;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+}
+
+/*============================
+お部屋
+============================*/
+#rooms .mainvisual {
+  background-image: url(../img/rooms/rooms_mainvisual.jpg);
+}
+#rooms .lead {
+  margin: 20px auto 30px;
+  padding: 0 15px;
+}
+#rooms .contents section h2 {
+  color: #932536;
+  font-size: 1.5rem;
+  line-height: 2.4rem;
+  margin: 0 15px;
+}
+#rooms .contents section .photo {
+  width: 100%;
+  height: auto;
+}
+#rooms .contents section .cad {
+  display: block;
+  margin: 30px auto 30px auto;
+}
+
+/*============================
+お風呂
+============================*/
+#spa .mainvisual {
+  background-image: url(../img/spa/spa_mainvisual.jpg);
+}
+#spa .lead {
+  margin: 20px auto 30px;
+  padding: 0 15px;
+}
+#spa .contents section {
+  margin-bottom: 50px;
+}
+#spa .contents section h2 {
+  text-align: center;
+  margin: 10px auto 0 auto;
+}
+#spa .contents section.brownWrapper {
+  padding: 0 0 30px 0;
+}
+#spa .contents section.brownWrapper .photo {
+  width: 100%;
+  height: auto;
+}
+#spa .contents section.brownWrapper div {
+  margin: 15px 15px;
+}
+#spa .contents section.brownWrapper div h3 {
+  text-align: center;
+}
+
+/*============================
+館内案内
+============================*/
+#facilities .mainvisual {
+  background-image: url(../img/facilities/facilities_mainvisual.jpg);
+}
+#facilities .lead {
+  margin-bottom: 50px;
+  padding: 20px 0;
+}
+#facilities .lead img {
+  width: 90%;
+  margin: 0 auto;
+}
+#facilities .lead p.text {
+  color: #000;
+  font-size: 1.4rem;
+  margin: 20px 15px 0 15px;
+  text-align: left;
+}
+#facilities .lead p.notice {
+  font-size: 80%;
+  margin: 1em 15px 0 15px;
+  color: #000;
+  text-align: left;
+}
+#facilities .contents section {
+  margin-bottom: 45px;
+}
+#facilities .contents section.detail {
+  margin: 0 15px 50px 15px;
+}
+#facilities .contents section.detail h2 {
+  font-size: 20px;
+  color: #292c7f;
+  text-align: center;
+  margin-bottom: 20px;
+}
+#facilities .contents section.detail dl {
+  margin: 0;
+}
+#facilities .contents section.detail dl dt {
+  margin: 0;
+}
+#facilities .contents section.detail dl dd {
+  margin: 0 0 10px 0;
+}
+#facilities .contents section.detail .notice {
+  font-size: 80%;
+  margin-bottom: 20px;
+}
+
+/*============================
+お料理
+============================*/
+#food .mainvisual {
+  background-image: url(../img/food/food_mainvisual.jpg);
+}
+#food .lead {
+  padding: 30px 0;
+}
+#food .contents section {
+  margin-bottom: 50px;
+}
+#food .contents section p.other_menu_text {
+  text-align: left;
+  margin: 10px;
+  font-size: 1.4rem;
+}
+#food .contents section table.other_menu {
+  margin: 0 10px 30px 10px;
+}
+#food .contents section table.other_menu td {
+  font-size: 1.4rem;
+  line-height: 2.2rem;
+  padding: 2px;
+}
+/*============================
+交通案内
+============================*/
+#access .mainvisual {
+  background-image: url(../img/access/access_mainvisual.png);
+}
+#access .lead h1 {
+  padding: 30px 0;
+}
+#access .contents section {
+  padding-bottom: 50px;
+}
+#access .contents section h2 {
+  color: #292c7f;
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+#access .contents section .flow {
+  margin: 0 auto 50px auto;
+  display: block;
+}
+#access .contents section .walkingmap {
+  display: block;
+  margin: 0 auto 15px auto;
+  width: 90%;
+}
+#access .contents section a.btn_blue {
+  margin: 0 15px;
+}
+#access .contents section.address {
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+  margin: 0 15px 20px 15px;
+  padding: 20px 0;
+}
+#access .contents section.address .name {
+  font-size: 20px;
+}
+#access .contents section.address .add {
+  font-size: 15px;
+}
+#access .contents section.address .gmap {
+  margin-top: 15px;
+  position: relative;
+  padding-bottom: 56.25%;
+  padding-top: 30px;
+  height: 0;
+  overflow: hidden;
+}
+#access .contents section.address .gmap iframe,
+#access .contents section.address .gmap object,
+#access .contents section.address .gmap embed {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+#access .contents section.brownWrapper .inner p {
+  line-height: 2.8rem;
+}
+
+/*============================
+お薦めプラン
+============================*/
+#plan .mainvisual {
+  background-image: url(../img/plan/plan_mainvisual.jpg);
+}
+#plan .contents {
+  background-color: #ede1d4;
+}
+#plan .contents h1 {
+  color: #292c7f;
+  background-color: #ffcc66;
+  text-align: center;
+  font-size: 1.8rem;
+  margin: 0 !important;
+}
+#plan .contents .inner {
+  width: 90%;
+  margin: 15px auto;
+  padding-bottom: 50px;
+}
+#plan .contents .inner p.lead {
+  color: #292c7f;
+  font-size: 1.5rem;
+  text-align: center;
+}
+#plan .contents .inner section {
+  padding-top: 30px;
+}
+#plan .contents .inner section .plan_img {
+  display: block;
+  margin: 0 auto;
+}
+#plan .contents .inner section .plan_detail {
+  border-bottom: 1px solid #000;
+  padding: 30px 0;
+}
+#plan .contents .inner section .plan_detail h2 {
+  font-size: 2rem;
+  color: #292c7f;
+  line-height: 2.2rem;
+  margin-bottom: 10px;
+}
+#plan .contents .inner section .plan_detail h2 span {
+  color: #000;
+  font-size: 1.5rem;
+  display: block;
+}
+#plan .contents .inner section .plan_detail p.caption {
+  color: #ff0000;
+  font-size: 1.4rem;
+  line-height: 1.8rem;
+  margin-top: 15px;
+}
+#plan .contents .inner section .plan_detail p.spec {
+  line-height: 2.4rem;
+}
+#plan .contents .inner section .plan_detail table.price {
+  color: #ff0000;
+  width: 100%;
+  border: 0;
+  border-collapse: collapse;
+}
+#plan .contents .inner section .plan_detail table.price th {
+  text-align: left;
+  font-weight: normal;
+}
+#plan .contents .inner section .plan_detail table.price td {
+  text-align: right;
+}
+#plan .contents .inner .btm_txt {
+  margin-top: 20px;
+  color: #ff0000;
+  text-align: center;
+  line-height: 2.4rem;
+}
+
+/*============================
+英語ページ
+============================*/
+#eng header {
+  text-align: left;
+}
+#eng header .logo {
+  padding: 0 0 0 15px;
+}
+#eng header a.eng-menu {
+  position: absolute;
+  color: #932536;
+  top: 20px;
+  right: 15px;
+  font-size: 1.2rem;
+}
+#eng .mainvisual {
+  background-image: url(../img/eng/eng_mainvisual.jpg);
+}
+#eng .lead {
+  padding: 30px 0;
+}
+#eng .lead h1 {
+  font-size: 2rem;
+  line-height: 2.8rem;
+  margin-bottom: 20px;
+}
+#eng .lead p {
+  color: #000;
+  font-size: 1.4rem;
+  margin: 0 auto;
+  width: 90%;
+  text-align: left;
+}
+#eng .lead .gtranslate {
+  margin: 0 auto 20px auto;
+  text-align: right;
+  width: 90%;
+}
+#eng .contents section div.inner {
+  margin: 0 auto;
+  width: 90%;
+}
+#eng .contents section div.inner h2 {
+  border-top: 1px solid #000;
+  padding: 20px 0 10px 0;
+  text-align: center;
+  font-size: 1.8rem;
+  color: #292c7f;
+}
+#eng .contents section div.inner p {
+  font-size: 1.4rem;
+  line-height: 2.4rem;
+}
+#eng .contents section .eng_sliderWrapper {
+  position: relative;
+  width: 740px;
+  left: 50%;
+  margin-left: -370px;
+  padding: 30px 0;
+}
+#eng .contents section .wifi {
+  text-align: center;
+  margin-bottom: 10px;
+}
+#eng .contents section.access .inner {
+  text-align: center;
+}
+#eng .contents section.access .inner h3 {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+#eng .contents section.access .inner img {
+  margin-bottom: 30px;
+}
+#eng .contents section.link .inner a {
+  margin-bottom: 15px;
+}
+
+/*=====================
+static
+=====================*/
+#static .container h1 {
+  font-size: 2rem;
+  margin-top: 60px;
+  text-align: center;
+  background-color: #eee2d5;
+  line-height: 3rem;
+  padding: 10px 0;
+}
+#static .container .contents {
+  padding: 30px 0;
+}
+#static .container .contents section {
+  width: 90%;
+  margin: 0 auto 30px auto;
+}
+#static .container .contents section p.title {
+  color: #292c7f;
+  font-weight: bold;
+}

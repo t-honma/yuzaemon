@@ -1,0 +1,200 @@
+html{
+	font-size:62.5%;
+}
+body{
+	font-family: 游明朝,"Yu Mincho",YuMincho,"Hiragino Mincho ProN",HGS明朝E,メイリオ,Meiryo,serif;
+	font-size: 1.6rem;
+}
+a{
+	text-decoration: none;
+}
+
+/*==============================
+common
+==============================*/
+
+/* header */
+header{
+	width:1000px;
+	margin: 0 auto;
+	position: relative;
+
+	.logo{
+		display: block;
+		width: 418px;
+		height: 152px;
+		position: absolute;
+		top: 34px;
+		right: 0;
+	}
+
+	ul.gnavi{
+		position: absolute;
+		top: 0;
+		left: 140px;
+		font-size: 0;
+		li{
+			background-color: rgba(255, 255, 255, 0.4);
+			background: rgba(255, 255, 255, 0.4);
+			color: rgba(255, 255, 255, 0.4);
+			box-sizing: border-box;
+			text-align: center;
+			margin:0 25px 0 0;
+			display: inline-block;
+			vertical-align: top;
+			&.sub{
+				margin: 0 8px 0 0;
+			}
+			&:hover{
+				background-color: rgba(255, 255, 255, 0.8);
+				background: rgba(255, 255, 255, 0.8);
+			}
+			a{
+				box-sizing: border-box;
+				display: block;
+				padding: 65px 0 0 0;
+				width: 40px;
+				height: 200px;
+			}
+		}
+	}
+
+	ul.plan{
+		position: absolute;
+		top: 65px;
+		left: 0;
+		li{
+			background-color: #292c7f;
+			width: 40px;
+			display: inline-block;
+			margin: 0 15px 0 0;
+			padding: 5px 0; 
+			text-align: center;
+			vertical-align: top;
+			&:hover{
+				opacity:0.8;
+			}
+			a{}
+		}
+	}
+
+	ul.tel{
+		position: absolute;
+		width: 334px;
+		top: 195px;
+		right:0;
+		li{
+			background-color: #231815;
+			box-sizing: border-box;
+			padding:5px 0;
+			display: block;
+			text-align: center;
+			float: right;
+			vertical-align: middle;
+			&.tel{
+				width: 340px;
+				margin-bottom: 15px;
+			}
+			&.eng{
+				margin:0 15px 0 0;
+				a{
+					color:#fff;
+					display:block;
+					padding:0 10px;
+				}
+			}
+			&.jpn{
+				padding:5px 10px;
+				a{
+					color:#fff;
+				}
+			}
+			&.thai{
+				a{
+					color:#fff;
+					display:block;
+					padding:0 10px;
+				}
+			}
+			&:hover{
+				opacity:0.8;
+			}
+		}
+	}
+}
+
+/* footer */
+footer{
+	background-color: #c89664;
+	width: 100%;
+	ul.footer_navi{
+		background-color: #292c7f;
+		text-align: center;
+		li{
+			display: inline-block;
+			margin:0 15px;
+			padding:10px 0; 
+			a{
+				color: #fff;
+				font-size:15px;
+			}
+		}
+	}
+	.inner{
+		padding: 20px 0;
+		p{
+			color: #fff;
+			line-height: 2.4rem;
+			&.name{
+				font-size: 1.8rem;
+				margin-bottom: 10px;
+			}
+			a.mail{
+				color:#fff;
+			}
+		}
+
+		ul.plan{
+			width: 320px;
+			position: absolute;
+			top: 25px;
+			right:0;
+			li{
+				background-color: #292c7f;
+				display: inline-block;
+				margin-bottom: 10px;
+				padding: 5px 10px;
+				float: right;
+			}
+		}
+	}
+}
+.pagetop{
+	margin: 20px auto 10px auto;
+	width:1000px;
+	text-align: right;
+	a{
+		background-image: url(../img/common/pagetop_bg.png);
+		background-repeat: no-repeat;
+		background-position:left center;
+		color: #000;
+		padding: 2px 0 2px 20px;
+
+	}
+}
+
+/*=====================
+button
+======================*/
+
+a.btn-blue{
+	display: inline-block;
+	background-color: #292c7f;
+	background-image: url(../img/common/btn-blue_bg.png);
+	background-position: 10px center;
+	background-repeat: no-repeat;
+	color: #fff;
+	font-size: 15px;
+	padding: 0 10px 0 25px;
+	width:auto;
+}

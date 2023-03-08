@@ -1,0 +1,169 @@
+html{
+	font-size:62.5%;
+}
+body{
+	font-family: 游明朝,"Yu Mincho",YuMincho,"Hiragino Mincho ProN",HGS明朝E,"Sawarabi Mincho",serif;
+	font-size: 1.6rem;
+}
+a{
+	text-decoration: none;
+}
+img{
+	max-width: 100%;
+	height: auto;
+}
+
+.sans-serif{
+	font-family: -apple-system, blinkMacSystemFont, /* Macの欧文はSan Francisco (OS X 10.11以降) */
+               'Helvetica Neue',            /* Macの欧文 (OS X 10.10以前) */
+               'Segoe UI',                  /* Windowsの欧文 */
+               'Hiragino Kaku Gothic ProN', /* Macのヒラギノ */
+               Meiryo,                      /* Windowsのメイリオ */
+               sans-serif;
+}
+
+.container{
+	width:100%;
+	overflow: hidden;
+}
+
+/*=============================
+button
+============================== */
+.btn_blue{
+	color: #fff;
+	background-color: #292c7f;
+	text-align: center;
+	border:none;
+	padding: 10px 25px;
+	display: block;
+	box-sizing: border-box;
+}
+
+/*=============================
+header
+============================== */
+header{
+	box-sizing:border-box;
+	background-color: #fff;
+	width: 100%;
+	height: 60px;
+	position: absolute;
+	text-align: center;
+	padding: 10px 0;
+	z-index: 9999;
+	top: 0;
+	p.logo{
+		img{
+			width:141px;
+			height:auto;
+		}
+	}
+
+	ul.gnavi{
+		background-color: #fff;
+		li{
+			.menu{
+				display: block;
+				width:28px;
+				height: 21px;
+				position: absolute;
+				top: 19px;
+				right: 15px;
+				background-image: url(../img/common/header_menu_open.png);
+				background-size: cover;
+				&.active{
+					background-image: url(../img/common/header_menu_close.png);
+				}
+			}
+
+			ul.child{
+				display: none;
+    			border-top: 1px solid #932536;
+    			&.active{
+		    		display: block;
+		    		height: auto;
+		    	}
+
+		    	li{
+		    		border-bottom: 1px solid #932536;
+		    		background-image: url(../img/common/gnavi_allow.png);
+		    		background-position: right 25px center;
+		    		background-repeat: no-repeat;
+		    		-webkit-background-size: 9px auto;
+		    		background-size: 9px auto;
+		    		a{
+		    			color: #000;
+		    			display: block;
+		    			text-align: left;
+		    			box-sizing: border-box;
+		    			padding: 10px 25px;
+		    		}
+		    		&.button{
+		    			padding: 15px 10px 5px 10px;
+		    			border-bottom: none;
+		    			background-color: #c89664;
+		    			background-image: none;
+		    			a{
+							color: #fff;
+							text-align: center;
+							margin-bottom: 10px;
+		    			}
+
+		    		}
+		    	}
+			}
+
+		}
+	}
+}
+/*================================
+footer
+================================*/
+footer{
+	background-color: #c89664;
+	color: #fff;
+	text-align: center;
+	margin:30px 0 0 0;
+	padding: 50px 0;
+	a.logo{
+		display: block;
+		width: 196px;
+		margin: 0 auto 15px auto;
+	}
+	.button{
+		margin: 0 20px;
+		a{
+			margin-bottom: 15px;
+		}
+	}
+	p{
+		font-size: 1.4rem;
+		line-height: 2.4rem;
+	}
+	.address{
+		a{
+			color: #fff;
+		}
+	}
+	a.mail{
+		color:#fff;
+	}
+
+	.sns{
+		text-align: center;
+		margin-top: 20px;
+		li{
+			display: inline-block;
+			margin:0 10px;
+			text-align: center;
+			a{
+				display: block;
+				img{
+					width:auto;
+					height: 40px;
+				}
+			}
+		}
+	}
+}
