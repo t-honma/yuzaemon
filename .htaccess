@@ -1,0 +1,9 @@
+
+#---ここから---#
+php_flag mbstring.encoding_translation off
+php_value default_charset "UTF-8"
+#---ここまで---#
+
+RewriteEngine on
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://yuzaemon.jp/$1 [R=301,L]
